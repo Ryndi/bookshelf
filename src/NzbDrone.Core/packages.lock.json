@@ -151,20 +151,20 @@
       },
       "NetVips.Native": {
         "type": "Direct",
-        "requested": "[8.18.7, )",
-        "resolved": "8.18.7",
-        "contentHash": "xkFI43xJczlO09+2vWbS3+Zy9jZpRv96fjNd0g5wqwsLqcERdi0FPAc4fHcgiw0k716CjUZnUdbf1/bx+KhcVQ==",
+        "requested": "[8.18.8, )",
+        "resolved": "8.18.8",
+        "contentHash": "oFPIJBFOMcUkdnIG3QAVfAEh66/RtbH7QXEmuVHY1XMPzeLkyEb4Tf1gSoZyor8RJ6MdiWf0pqcQutHmwkMAPA==",
         "dependencies": {
-          "NetVips.Native.linux-arm": "8.18.7",
-          "NetVips.Native.linux-arm64": "8.18.7",
-          "NetVips.Native.linux-musl-arm64": "8.18.7",
-          "NetVips.Native.linux-musl-x64": "8.18.7",
-          "NetVips.Native.linux-x64": "8.18.7",
-          "NetVips.Native.osx-arm64": "8.18.7",
-          "NetVips.Native.osx-x64": "8.18.7",
-          "NetVips.Native.win-arm64": "8.18.7",
-          "NetVips.Native.win-x64": "8.18.7",
-          "NetVips.Native.win-x86": "8.18.7"
+          "NetVips.Native.linux-arm": "8.18.8",
+          "NetVips.Native.linux-arm64": "8.18.8",
+          "NetVips.Native.linux-musl-arm64": "8.18.8",
+          "NetVips.Native.linux-musl-x64": "8.18.8",
+          "NetVips.Native.linux-x64": "8.18.8",
+          "NetVips.Native.osx-arm64": "8.18.8",
+          "NetVips.Native.osx-x64": "8.18.8",
+          "NetVips.Native.win-arm64": "8.18.8",
+          "NetVips.Native.win-x64": "8.18.8",
+          "NetVips.Native.win-x86": "8.18.8"
         }
       },
       "Newtonsoft.Json": {
@@ -678,53 +678,53 @@
       },
       "NetVips.Native.linux-arm": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "yiRfPK0I5scNE4p/XpBy3U9tbG2+fgcbrCjXhmCeY1hs0hZVhIWOW3AzBpPEcPqwzrD7ScLK7XNoIQBBG04JdA=="
+        "resolved": "8.18.8",
+        "contentHash": "y54hY9vf60LFu9dXF9kMBmNDxltI61iUUl4+DHfmwP89Qy9bgZ1RmTbgMV7rEPkPr8J8qok5rZaoWBj7EUS5Vg=="
       },
       "NetVips.Native.linux-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "nCKwMXFz+uyjouDskMxlF1XkgxGeGjyTTLcEcp+CeF8leqxrtylT8Thot7SUtiffEqeaVLOLH6YY6iknbiq/TA=="
+        "resolved": "8.18.8",
+        "contentHash": "8W5/3tfm76AQZWtwfzIfiKFUrrTy2oVDQtZdOgoOWhier9oD0QFKKkw1YqyWp/OZeATYU9xkzb4M48baXH55Lg=="
       },
       "NetVips.Native.linux-musl-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "BsGWSChhQGSmMygaTe3mXEuT8FxKxCwYi32LckfgwnPyOla+Aph2wIXbNSlW/CX7n5Lx40h6KeEp0NB3S2/H7A=="
+        "resolved": "8.18.8",
+        "contentHash": "MHYpkpWL33r/icQLflX0NYn6z0GeSOJdoXEypkFGf9keZYVxU8pFhhGL9kZsjXNlRtRHUpBSa6KaJq/0iyIfHQ=="
       },
       "NetVips.Native.linux-musl-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "oX6jGZKGtc+VdhH5AF26DJgGVGiM1XDKqfJQ/bwn2xZ7I72SYKWWT4JtGlpUb02dwQ7/xKUXGZOGWoJX3QdOLw=="
+        "resolved": "8.18.8",
+        "contentHash": "8PmFvqbDf3abIwn+LjlE7QeoDEMVopWJToCMpczKbcCa3mOQdD7a4c62T41Q7y4Zae+k4FfSK3mCkN8nHrhEDQ=="
       },
       "NetVips.Native.linux-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "Ao/eWVNRZRM8/j8Dhp62XARwPzrTGMl4nheNQlQvp8P2Ybpdzj1+SeXRBlUCaH8phlCrEUSabz/5lpmnw3Wmig=="
+        "resolved": "8.18.8",
+        "contentHash": "yC78kI+mGIocbxcPJXXbPoOTmZtpSpGxust7EX6MqBWa94q6TJccBrYG8FpEqw8nKL6FJ7xA9AcsnBL94smnsw=="
       },
       "NetVips.Native.osx-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "DMMjnEXeEpOQ8zvM47ZkvnGlDAK7oBZ8vH2zhYeuusrsqiameQ0GFmQginThqcFR4k8G7eMUARkrPbclcuKqIw=="
+        "resolved": "8.18.8",
+        "contentHash": "0AnXnNHJLX9pRcPDwlE28sFDYRPxwnhOnv+VvOHO4jMcD6GRsbz9PUP5hGzrJ1kJfUx3Id6BaX/2i/gaan/tAA=="
       },
       "NetVips.Native.osx-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "oiyOLIFSfmsHUEsuCsQ5At2fCTkgguQkYOFti4K1SKgIIgdoCPbEZ1GgAzZpIh0GdLOsCks9knA36rL0mS2ABg=="
+        "resolved": "8.18.8",
+        "contentHash": "chQZ0DwYlizUzygEoSMJZNipgHM4QHqhZzVDnAFhTtj4CawXLBG38ZBx3yVDnYj0tBzzVpYdh8DVUuuKBHbfVA=="
       },
       "NetVips.Native.win-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "xZGa709UzaMRL6TUKXvNboEeP6rVqgPjP+5u1pXkwq1tXFcauNwXWIMy5ozsrCOf7xvxvcmWf+Y+rtCRpwmGBA=="
+        "resolved": "8.18.8",
+        "contentHash": "YB71202ctD850R1f14sg8KN9U1auqjUys7uuOoho9sNCI0lB+PyfRWpV9vOL+KIKlKaAUi5Jz6gsOBJl9szkww=="
       },
       "NetVips.Native.win-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "xmJCf4GoVHOSB7nED+/JxP6nxx+a/JZTqv3VQ8ni1LdZb3dewcMwSJPjEItdzNMpKLJL/40HZG42/dP05ifEJA=="
+        "resolved": "8.18.8",
+        "contentHash": "IVtZit2XSYwHQdhCdPWQBGMp/BxUC1qy8RFaDRr7ObLoiJdYqdW1Zl5wcghPl4smENI7bWdAJDZw6WA7ZQeBGQ=="
       },
       "NetVips.Native.win-x86": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "+IApKYlxKMJCM3dUCJmhdXCd5PtYyl61Dm2/Mir+PAsdxCtrG03XD2Rc51dlpU2JpRIjLMiPJZEGaItU4bQ9IQ=="
+        "resolved": "8.18.8",
+        "contentHash": "kaLl2UyBoj+KkWVeYUaypiunFupTG10ILiTZHRis+Yg0lY72/UYTNALPZ8kJv6VHGq9ak2Idv7FZiPuEXmXXCw=="
       },
       "Polly.Contrib.WaitAndRetry": {
         "type": "Transitive",
@@ -1212,53 +1212,53 @@
       },
       "NetVips.Native.linux-arm": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "yiRfPK0I5scNE4p/XpBy3U9tbG2+fgcbrCjXhmCeY1hs0hZVhIWOW3AzBpPEcPqwzrD7ScLK7XNoIQBBG04JdA=="
+        "resolved": "8.18.8",
+        "contentHash": "y54hY9vf60LFu9dXF9kMBmNDxltI61iUUl4+DHfmwP89Qy9bgZ1RmTbgMV7rEPkPr8J8qok5rZaoWBj7EUS5Vg=="
       },
       "NetVips.Native.linux-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "nCKwMXFz+uyjouDskMxlF1XkgxGeGjyTTLcEcp+CeF8leqxrtylT8Thot7SUtiffEqeaVLOLH6YY6iknbiq/TA=="
+        "resolved": "8.18.8",
+        "contentHash": "8W5/3tfm76AQZWtwfzIfiKFUrrTy2oVDQtZdOgoOWhier9oD0QFKKkw1YqyWp/OZeATYU9xkzb4M48baXH55Lg=="
       },
       "NetVips.Native.linux-musl-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "BsGWSChhQGSmMygaTe3mXEuT8FxKxCwYi32LckfgwnPyOla+Aph2wIXbNSlW/CX7n5Lx40h6KeEp0NB3S2/H7A=="
+        "resolved": "8.18.8",
+        "contentHash": "MHYpkpWL33r/icQLflX0NYn6z0GeSOJdoXEypkFGf9keZYVxU8pFhhGL9kZsjXNlRtRHUpBSa6KaJq/0iyIfHQ=="
       },
       "NetVips.Native.linux-musl-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "oX6jGZKGtc+VdhH5AF26DJgGVGiM1XDKqfJQ/bwn2xZ7I72SYKWWT4JtGlpUb02dwQ7/xKUXGZOGWoJX3QdOLw=="
+        "resolved": "8.18.8",
+        "contentHash": "8PmFvqbDf3abIwn+LjlE7QeoDEMVopWJToCMpczKbcCa3mOQdD7a4c62T41Q7y4Zae+k4FfSK3mCkN8nHrhEDQ=="
       },
       "NetVips.Native.linux-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "Ao/eWVNRZRM8/j8Dhp62XARwPzrTGMl4nheNQlQvp8P2Ybpdzj1+SeXRBlUCaH8phlCrEUSabz/5lpmnw3Wmig=="
+        "resolved": "8.18.8",
+        "contentHash": "yC78kI+mGIocbxcPJXXbPoOTmZtpSpGxust7EX6MqBWa94q6TJccBrYG8FpEqw8nKL6FJ7xA9AcsnBL94smnsw=="
       },
       "NetVips.Native.osx-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "DMMjnEXeEpOQ8zvM47ZkvnGlDAK7oBZ8vH2zhYeuusrsqiameQ0GFmQginThqcFR4k8G7eMUARkrPbclcuKqIw=="
+        "resolved": "8.18.8",
+        "contentHash": "0AnXnNHJLX9pRcPDwlE28sFDYRPxwnhOnv+VvOHO4jMcD6GRsbz9PUP5hGzrJ1kJfUx3Id6BaX/2i/gaan/tAA=="
       },
       "NetVips.Native.osx-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "oiyOLIFSfmsHUEsuCsQ5At2fCTkgguQkYOFti4K1SKgIIgdoCPbEZ1GgAzZpIh0GdLOsCks9knA36rL0mS2ABg=="
+        "resolved": "8.18.8",
+        "contentHash": "chQZ0DwYlizUzygEoSMJZNipgHM4QHqhZzVDnAFhTtj4CawXLBG38ZBx3yVDnYj0tBzzVpYdh8DVUuuKBHbfVA=="
       },
       "NetVips.Native.win-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "xZGa709UzaMRL6TUKXvNboEeP6rVqgPjP+5u1pXkwq1tXFcauNwXWIMy5ozsrCOf7xvxvcmWf+Y+rtCRpwmGBA=="
+        "resolved": "8.18.8",
+        "contentHash": "YB71202ctD850R1f14sg8KN9U1auqjUys7uuOoho9sNCI0lB+PyfRWpV9vOL+KIKlKaAUi5Jz6gsOBJl9szkww=="
       },
       "NetVips.Native.win-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "xmJCf4GoVHOSB7nED+/JxP6nxx+a/JZTqv3VQ8ni1LdZb3dewcMwSJPjEItdzNMpKLJL/40HZG42/dP05ifEJA=="
+        "resolved": "8.18.8",
+        "contentHash": "IVtZit2XSYwHQdhCdPWQBGMp/BxUC1qy8RFaDRr7ObLoiJdYqdW1Zl5wcghPl4smENI7bWdAJDZw6WA7ZQeBGQ=="
       },
       "NetVips.Native.win-x86": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "+IApKYlxKMJCM3dUCJmhdXCd5PtYyl61Dm2/Mir+PAsdxCtrG03XD2Rc51dlpU2JpRIjLMiPJZEGaItU4bQ9IQ=="
+        "resolved": "8.18.8",
+        "contentHash": "kaLl2UyBoj+KkWVeYUaypiunFupTG10ILiTZHRis+Yg0lY72/UYTNALPZ8kJv6VHGq9ak2Idv7FZiPuEXmXXCw=="
       },
       "runtime.any.System.IO": {
         "type": "Transitive",
@@ -1526,53 +1526,53 @@
       },
       "NetVips.Native.linux-arm": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "yiRfPK0I5scNE4p/XpBy3U9tbG2+fgcbrCjXhmCeY1hs0hZVhIWOW3AzBpPEcPqwzrD7ScLK7XNoIQBBG04JdA=="
+        "resolved": "8.18.8",
+        "contentHash": "y54hY9vf60LFu9dXF9kMBmNDxltI61iUUl4+DHfmwP89Qy9bgZ1RmTbgMV7rEPkPr8J8qok5rZaoWBj7EUS5Vg=="
       },
       "NetVips.Native.linux-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "nCKwMXFz+uyjouDskMxlF1XkgxGeGjyTTLcEcp+CeF8leqxrtylT8Thot7SUtiffEqeaVLOLH6YY6iknbiq/TA=="
+        "resolved": "8.18.8",
+        "contentHash": "8W5/3tfm76AQZWtwfzIfiKFUrrTy2oVDQtZdOgoOWhier9oD0QFKKkw1YqyWp/OZeATYU9xkzb4M48baXH55Lg=="
       },
       "NetVips.Native.linux-musl-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "BsGWSChhQGSmMygaTe3mXEuT8FxKxCwYi32LckfgwnPyOla+Aph2wIXbNSlW/CX7n5Lx40h6KeEp0NB3S2/H7A=="
+        "resolved": "8.18.8",
+        "contentHash": "MHYpkpWL33r/icQLflX0NYn6z0GeSOJdoXEypkFGf9keZYVxU8pFhhGL9kZsjXNlRtRHUpBSa6KaJq/0iyIfHQ=="
       },
       "NetVips.Native.linux-musl-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "oX6jGZKGtc+VdhH5AF26DJgGVGiM1XDKqfJQ/bwn2xZ7I72SYKWWT4JtGlpUb02dwQ7/xKUXGZOGWoJX3QdOLw=="
+        "resolved": "8.18.8",
+        "contentHash": "8PmFvqbDf3abIwn+LjlE7QeoDEMVopWJToCMpczKbcCa3mOQdD7a4c62T41Q7y4Zae+k4FfSK3mCkN8nHrhEDQ=="
       },
       "NetVips.Native.linux-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "Ao/eWVNRZRM8/j8Dhp62XARwPzrTGMl4nheNQlQvp8P2Ybpdzj1+SeXRBlUCaH8phlCrEUSabz/5lpmnw3Wmig=="
+        "resolved": "8.18.8",
+        "contentHash": "yC78kI+mGIocbxcPJXXbPoOTmZtpSpGxust7EX6MqBWa94q6TJccBrYG8FpEqw8nKL6FJ7xA9AcsnBL94smnsw=="
       },
       "NetVips.Native.osx-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "DMMjnEXeEpOQ8zvM47ZkvnGlDAK7oBZ8vH2zhYeuusrsqiameQ0GFmQginThqcFR4k8G7eMUARkrPbclcuKqIw=="
+        "resolved": "8.18.8",
+        "contentHash": "0AnXnNHJLX9pRcPDwlE28sFDYRPxwnhOnv+VvOHO4jMcD6GRsbz9PUP5hGzrJ1kJfUx3Id6BaX/2i/gaan/tAA=="
       },
       "NetVips.Native.osx-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "oiyOLIFSfmsHUEsuCsQ5At2fCTkgguQkYOFti4K1SKgIIgdoCPbEZ1GgAzZpIh0GdLOsCks9knA36rL0mS2ABg=="
+        "resolved": "8.18.8",
+        "contentHash": "chQZ0DwYlizUzygEoSMJZNipgHM4QHqhZzVDnAFhTtj4CawXLBG38ZBx3yVDnYj0tBzzVpYdh8DVUuuKBHbfVA=="
       },
       "NetVips.Native.win-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "xZGa709UzaMRL6TUKXvNboEeP6rVqgPjP+5u1pXkwq1tXFcauNwXWIMy5ozsrCOf7xvxvcmWf+Y+rtCRpwmGBA=="
+        "resolved": "8.18.8",
+        "contentHash": "YB71202ctD850R1f14sg8KN9U1auqjUys7uuOoho9sNCI0lB+PyfRWpV9vOL+KIKlKaAUi5Jz6gsOBJl9szkww=="
       },
       "NetVips.Native.win-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "xmJCf4GoVHOSB7nED+/JxP6nxx+a/JZTqv3VQ8ni1LdZb3dewcMwSJPjEItdzNMpKLJL/40HZG42/dP05ifEJA=="
+        "resolved": "8.18.8",
+        "contentHash": "IVtZit2XSYwHQdhCdPWQBGMp/BxUC1qy8RFaDRr7ObLoiJdYqdW1Zl5wcghPl4smENI7bWdAJDZw6WA7ZQeBGQ=="
       },
       "NetVips.Native.win-x86": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "+IApKYlxKMJCM3dUCJmhdXCd5PtYyl61Dm2/Mir+PAsdxCtrG03XD2Rc51dlpU2JpRIjLMiPJZEGaItU4bQ9IQ=="
+        "resolved": "8.18.8",
+        "contentHash": "kaLl2UyBoj+KkWVeYUaypiunFupTG10ILiTZHRis+Yg0lY72/UYTNALPZ8kJv6VHGq9ak2Idv7FZiPuEXmXXCw=="
       },
       "runtime.any.System.IO": {
         "type": "Transitive",
@@ -1840,53 +1840,53 @@
       },
       "NetVips.Native.linux-arm": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "yiRfPK0I5scNE4p/XpBy3U9tbG2+fgcbrCjXhmCeY1hs0hZVhIWOW3AzBpPEcPqwzrD7ScLK7XNoIQBBG04JdA=="
+        "resolved": "8.18.8",
+        "contentHash": "y54hY9vf60LFu9dXF9kMBmNDxltI61iUUl4+DHfmwP89Qy9bgZ1RmTbgMV7rEPkPr8J8qok5rZaoWBj7EUS5Vg=="
       },
       "NetVips.Native.linux-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "nCKwMXFz+uyjouDskMxlF1XkgxGeGjyTTLcEcp+CeF8leqxrtylT8Thot7SUtiffEqeaVLOLH6YY6iknbiq/TA=="
+        "resolved": "8.18.8",
+        "contentHash": "8W5/3tfm76AQZWtwfzIfiKFUrrTy2oVDQtZdOgoOWhier9oD0QFKKkw1YqyWp/OZeATYU9xkzb4M48baXH55Lg=="
       },
       "NetVips.Native.linux-musl-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "BsGWSChhQGSmMygaTe3mXEuT8FxKxCwYi32LckfgwnPyOla+Aph2wIXbNSlW/CX7n5Lx40h6KeEp0NB3S2/H7A=="
+        "resolved": "8.18.8",
+        "contentHash": "MHYpkpWL33r/icQLflX0NYn6z0GeSOJdoXEypkFGf9keZYVxU8pFhhGL9kZsjXNlRtRHUpBSa6KaJq/0iyIfHQ=="
       },
       "NetVips.Native.linux-musl-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "oX6jGZKGtc+VdhH5AF26DJgGVGiM1XDKqfJQ/bwn2xZ7I72SYKWWT4JtGlpUb02dwQ7/xKUXGZOGWoJX3QdOLw=="
+        "resolved": "8.18.8",
+        "contentHash": "8PmFvqbDf3abIwn+LjlE7QeoDEMVopWJToCMpczKbcCa3mOQdD7a4c62T41Q7y4Zae+k4FfSK3mCkN8nHrhEDQ=="
       },
       "NetVips.Native.linux-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "Ao/eWVNRZRM8/j8Dhp62XARwPzrTGMl4nheNQlQvp8P2Ybpdzj1+SeXRBlUCaH8phlCrEUSabz/5lpmnw3Wmig=="
+        "resolved": "8.18.8",
+        "contentHash": "yC78kI+mGIocbxcPJXXbPoOTmZtpSpGxust7EX6MqBWa94q6TJccBrYG8FpEqw8nKL6FJ7xA9AcsnBL94smnsw=="
       },
       "NetVips.Native.osx-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "DMMjnEXeEpOQ8zvM47ZkvnGlDAK7oBZ8vH2zhYeuusrsqiameQ0GFmQginThqcFR4k8G7eMUARkrPbclcuKqIw=="
+        "resolved": "8.18.8",
+        "contentHash": "0AnXnNHJLX9pRcPDwlE28sFDYRPxwnhOnv+VvOHO4jMcD6GRsbz9PUP5hGzrJ1kJfUx3Id6BaX/2i/gaan/tAA=="
       },
       "NetVips.Native.osx-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "oiyOLIFSfmsHUEsuCsQ5At2fCTkgguQkYOFti4K1SKgIIgdoCPbEZ1GgAzZpIh0GdLOsCks9knA36rL0mS2ABg=="
+        "resolved": "8.18.8",
+        "contentHash": "chQZ0DwYlizUzygEoSMJZNipgHM4QHqhZzVDnAFhTtj4CawXLBG38ZBx3yVDnYj0tBzzVpYdh8DVUuuKBHbfVA=="
       },
       "NetVips.Native.win-arm64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "xZGa709UzaMRL6TUKXvNboEeP6rVqgPjP+5u1pXkwq1tXFcauNwXWIMy5ozsrCOf7xvxvcmWf+Y+rtCRpwmGBA=="
+        "resolved": "8.18.8",
+        "contentHash": "YB71202ctD850R1f14sg8KN9U1auqjUys7uuOoho9sNCI0lB+PyfRWpV9vOL+KIKlKaAUi5Jz6gsOBJl9szkww=="
       },
       "NetVips.Native.win-x64": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "xmJCf4GoVHOSB7nED+/JxP6nxx+a/JZTqv3VQ8ni1LdZb3dewcMwSJPjEItdzNMpKLJL/40HZG42/dP05ifEJA=="
+        "resolved": "8.18.8",
+        "contentHash": "IVtZit2XSYwHQdhCdPWQBGMp/BxUC1qy8RFaDRr7ObLoiJdYqdW1Zl5wcghPl4smENI7bWdAJDZw6WA7ZQeBGQ=="
       },
       "NetVips.Native.win-x86": {
         "type": "Transitive",
-        "resolved": "8.18.7",
-        "contentHash": "+IApKYlxKMJCM3dUCJmhdXCd5PtYyl61Dm2/Mir+PAsdxCtrG03XD2Rc51dlpU2JpRIjLMiPJZEGaItU4bQ9IQ=="
+        "resolved": "8.18.8",
+        "contentHash": "kaLl2UyBoj+KkWVeYUaypiunFupTG10ILiTZHRis+Yg0lY72/UYTNALPZ8kJv6VHGq9ak2Idv7FZiPuEXmXXCw=="
       },
       "runtime.any.System.IO": {
         "type": "Transitive",
