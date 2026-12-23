@@ -2,10 +2,14 @@
 # the Docker image and the dev container up to date.
 # https://docs.github.com/code-security/dependabot/working-with-dependabot/dependabot-options-reference
 #
-# Minor and patch updates come once a week, grouped into one pull request per
-# ecosystem. Major versions are left out of those: the server still targets .NET 6,
-# which the next major of most Microsoft and System packages no longer runs on, and
-# the UI's majors (React and the like) need code changes. Those are upgraded by hand.
+# Minor and patch updates of the server and the UI come once a week, grouped into one
+# pull request each. Major versions are left out of those: the server still targets
+# .NET 6, which the next major of most Microsoft and System packages no longer runs on,
+# and the UI's majors (React and the like) need code changes. Those are upgraded by hand.
+#
+# The rest is checked once a month. Every check is a workflow run of its own, and GitHub
+# has switched this fork's workflows off three times "to reduce the amount of compute
+# that is wasted".
 
 version: 2
 updates:
@@ -65,7 +69,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     groups:
       github-actions:
         patterns:
@@ -74,9 +78,9 @@ updates:
   - package-ecosystem: "docker"
     directory: "/docker"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
 
   - package-ecosystem: "devcontainers"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
