@@ -84,7 +84,7 @@
     "typescript": "5.9.3"
   },
   "devDependencies": {
-    "@babel/core": "7.29.20",
+    "@babel/core": "7.29.21",
     "@babel/eslint-parser": "7.29.20",
     "@babel/plugin-proposal-export-default-from": "7.29.17",
     "@babel/plugin-syntax-dynamic-import": "7.8.3",
@@ -100,7 +100,7 @@
     "babel-loader": "9.2.1",
     "babel-plugin-inline-classnames": "2.0.1",
     "babel-plugin-transform-react-remove-prop-types": "0.4.24",
-    "core-js": "3.51.0",
+    "core-js": "3.52.0",
     "css-loader": "6.11.0",
     "css-modules-typescript-loader": "4.0.1",
     "eslint": "8.57.1",
@@ -126,7 +126,7 @@
     "postcss-url": "10.1.4",
     "prettier": "2.8.8",
     "require-nocache": "1.0.0",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "style-loader": "3.3.4",
     "stylelint": "15.11.0",
     "stylelint-order": "6.0.4",
@@ -134,7 +134,7 @@
     "ts-loader": "9.6.2",
     "typescript-plugin-css-modules": "5.3.1",
     "url-loader": "4.1.1",
-    "webpack": "5.113.0",
+    "webpack": "5.114.2",
     "webpack-cli": "5.1.4",
     "webpack-livereload-plugin": "3.0.2",
     "worker-loader": "3.0.8"
